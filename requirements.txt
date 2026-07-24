@@ -1,0 +1,7 @@
+crewai
+crewai-tools
+langchain
+langchain-community
+langchain-groq
+duckduckgo-search
+python-dotenv
